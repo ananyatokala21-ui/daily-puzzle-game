@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Bluestock Daily Puzzle</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+<h1>Daily Puzzle Logic Game</h1>
+</header>
+
+<div class="game-container">
+
+<div class="stats">
+
+<p>Score: <span id="score">0</span></p>
+<p>Time: <span id="timer">30</span>s</p>
+
+</div>
+
+<div class="puzzle-box">
+
+<p id="question"></p>
+
+<input type="number" id="answer">
+
+<br><br>
+
+<button onclick="checkAnswer()">Submit</button>
+
+<button onclick="nextPuzzle()">Next Puzzle</button>
+
+<p id="result"></p>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

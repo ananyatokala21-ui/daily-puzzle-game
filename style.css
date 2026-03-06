@@ -1,0 +1,53 @@
+body{
+font-family:'Poppins', sans-serif;
+background-color:#F6F5F5;
+margin:0;
+text-align:center;
+color:#222222;
+}
+
+header{
+background-color:#414BEA;
+color:#FFFFFF;
+padding:20px;
+}
+
+.game-container{
+margin-top:40px;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:40px;
+font-weight:bold;
+}
+
+.puzzle-box{
+margin:20px auto;
+padding:25px;
+border-radius:10px;
+width:350px;
+background-color:#D9E2FF;
+}
+
+button{
+background-color:#414BEA;
+color:#FFFFFF;
+border:none;
+padding:10px 20px;
+margin:5px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background-color:#190482;
+}
+
+input{
+padding:8px;
+margin-top:10px;
+border-radius:5px;
+border:1px solid #BFCFE7;
+}
